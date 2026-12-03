@@ -12,3 +12,4 @@ COPY --from=build /app/target/*.jar app.jar
 EXPOSE 8080
 ENV SERVER_PORT=8080
 ENTRYPOINT ["sh", "-c", "exec java -Dserver.port=${PORT:-${SERVER_PORT:-8080}} -jar app.jar"]
+
