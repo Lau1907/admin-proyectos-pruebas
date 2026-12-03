@@ -4,4 +4,10 @@
 .DS_Store
 *.class
 ~$*
-~$*
+
+# Terraform / IaC (evitar fuga de secretos y estado local)
+*.tfvars
+!*.tfvars.example
+*.tfstate
+*.tfstate.*
+.terraform/

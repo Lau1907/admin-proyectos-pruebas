@@ -1,0 +1,10 @@
+# Copia este archivo como terraform.tfvars (ignorado por Git) y completa tus valores reales.
+# Nunca subas credenciales reales al repositorio.
+
+render_api_key  = "rnd_REEMPLAZAR_CON_TU_API_KEY_DE_RENDER"
+render_owner_id = "usr-REEMPLAZAR_CON_TU_OWNER_ID"
+repo_url        = "https://github.com/Lau1907/admin-proyectos-pruebas"
+branch          = "main"
+api_base_url    = "https://admin-proyectos-pruebas-production.up.railway.app"
+render_region   = "oregon"
+render_plan     = "starter"
