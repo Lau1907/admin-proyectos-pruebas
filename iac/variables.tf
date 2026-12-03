@@ -18,7 +18,7 @@ variable "repo_url" {
 variable "branch" {
   description = "Rama Git desplegada en Render"
   type        = string
-  default     = "main"
+  default     = "practica3-parte2"
 }
 
 variable "api_base_url" {
