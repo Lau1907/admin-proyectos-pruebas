@@ -1,0 +1,28 @@
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+  scrape_timeout: 10s
+
+rule_files:
+  - "alert_rules.yml"
+
+scrape_configs:
+  - job_name: "gestor-backend-railway"
+    scheme: https
+    metrics_path: "/actuator/prometheus"
+    static_configs:
+      - targets:
+          - "admin-proyectos-pruebas-production.up.railway.app"
+        labels:
+          service: "Ejercicio5MyAPIGestor"
+          platform: "railway"
+
+  - job_name: "gestor-frontend-render"
+    scheme: https
+    metrics_path: "/actuator/prometheus"
+    static_configs:
+      - targets:
+          - "gestor-proyectos-frontend-gly5.onrender.com"
+        labels:
+          service: "Ejercicio5Cliente"
+          platform: "render"
