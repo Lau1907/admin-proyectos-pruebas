@@ -1,0 +1,216 @@
+{
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {
+            "Flujo real Gestor de Proyectos": {
+                "name": "Flujo real Gestor de Proyectos",
+                "path": "::Flujo real Gestor de Proyectos",
+                "id": "04eedbba8f734da89f7d740d0ad93271",
+                "groups": {},
+                "checks": {
+                    "login HTTP 200": {
+                        "name": "login HTTP 200",
+                        "path": "::Flujo real Gestor de Proyectos::login HTTP 200",
+                        "id": "7a5d00e8a00677b4367bd69d8f421e03",
+                        "passes": 304,
+                        "fails": 0
+                    },
+                    "login usuario valido (nombre != 000)": {
+                        "name": "login usuario valido (nombre != 000)",
+                        "path": "::Flujo real Gestor de Proyectos::login usuario valido (nombre != 000)",
+                        "id": "9a8f2d6d113a66ef9e755ca7232d36d4",
+                        "passes": 0,
+                        "fails": 304
+                    },
+                    "buscarProyectos HTTP 200": {
+                        "id": "5cdb4436cc5097f00b9c16298e43c9a8",
+                        "passes": 304,
+                        "fails": 0,
+                        "name": "buscarProyectos HTTP 200",
+                        "path": "::Flujo real Gestor de Proyectos::buscarProyectos HTTP 200"
+                    },
+                    "buscarProyectos retorna arreglo": {
+                        "name": "buscarProyectos retorna arreglo",
+                        "path": "::Flujo real Gestor de Proyectos::buscarProyectos retorna arreglo",
+                        "id": "59f859241bcea9d07b9155e86dd6a4c2",
+                        "passes": 304,
+                        "fails": 0
+                    },
+                    "obtenerTareas HTTP 200": {
+                        "name": "obtenerTareas HTTP 200",
+                        "path": "::Flujo real Gestor de Proyectos::obtenerTareas HTTP 200",
+                        "id": "4f10b48b6b61cd6d144d14791c41f389",
+                        "passes": 304,
+                        "fails": 0
+                    },
+                    "obtenerTareas retorna arreglo": {
+                        "name": "obtenerTareas retorna arreglo",
+                        "path": "::Flujo real Gestor de Proyectos::obtenerTareas retorna arreglo",
+                        "id": "b1f11165038e3eeef6a3bd951f23ff1c",
+                        "passes": 304,
+                        "fails": 0
+                    }
+                }
+            }
+        },
+        "checks": {}
+    },
+    "metrics": {
+        "endpoint_tareas_duration": {
+            "p(90)": 145.62046489999997,
+            "p(95)": 157.59334574999997,
+            "avg": 126.78956399671056,
+            "min": 110.791017,
+            "med": 119.902399,
+            "max": 422.878938
+        },
+        "data_sent": {
+            "count": 125095,
+            "rate": 2067.480213475133
+        },
+        "iterations": {
+            "count": 304,
+            "rate": 5.02429341617523
+        },
+        "http_req_receiving": {
+            "max": 42.484601,
+            "p(90)": 0.6931873999999999,
+            "p(95)": 1.1792591999999982,
+            "avg": 0.4305988026315791,
+            "min": 0.036033,
+            "med": 0.14916800000000002
+        },
+        "vus_max": {
+            "value": 15,
+            "min": 15,
+            "max": 15
+        },
+        "http_req_waiting": {
+            "avg": 161.92261218311407,
+            "min": 109.630752,
+            "med": 132.1638125,
+            "max": 817.284733,
+            "p(90)": 221.2517342,
+            "p(95)": 259.2262355999998
+        },
+        "checks": {
+            "passes": 1520,
+            "fails": 304,
+            "value": 0.8333333333333334
+        },
+        "functional_errors": {
+            "passes": 304,
+            "fails": 608,
+            "thresholds": {
+                "rate<0.05": true
+            },
+            "value": 0.3333333333333333
+        },
+        "http_req_failed": {
+            "passes": 0,
+            "fails": 912,
+            "thresholds": {
+                "rate<0.05": false
+            },
+            "value": 0
+        },
+        "iteration_duration": {
+            "max": 2435.723917,
+            "p(90)": 1588.4170625000002,
+            "p(95)": 1657.1791107999998,
+            "avg": 1495.7014733782885,
+            "min": 1421.219816,
+            "med": 1461.5862915
+        },
+        "http_reqs": {
+            "count": 912,
+            "rate": 15.07288024852569
+        },
+        "http_req_duration{expected_response:true}": {
+            "max": 817.735403,
+            "p(90)": 222.0203407,
+            "p(95)": 259.62793899999986,
+            "avg": 162.609018455044,
+            "min": 110.791017,
+            "med": 133.059856
+        },
+        "http_req_blocked": {
+            "min": 0.00024,
+            "med": 0.000652,
+            "max": 281.672333,
+            "p(90)": 0.00091,
+            "p(95)": 0.0010138999999999999,
+            "avg": 2.063129335526316
+        },
+        "endpoint_proyectos_duration": {
+            "avg": 149.99758232894723,
+            "min": 116.050291,
+            "med": 127.79906600000001,
+            "max": 817.735403,
+            "p(90)": 176.07123479999996,
+            "p(95)": 325.28421884999915
+        },
+        "http_req_sending": {
+            "avg": 0.25580746929824544,
+            "min": 0.089041,
+            "med": 0.2466235,
+            "max": 0.867104,
+            "p(90)": 0.3366126,
+            "p(95)": 0.36601395
+        },
+        "group_duration": {
+            "med": 460.497129,
+            "max": 1435.473235,
+            "p(90)": 587.9117092,
+            "p(95)": 656.3738595999998,
+            "avg": 494.9584027105267,
+            "min": 420.000457
+        },
+        "vus": {
+            "value": 1,
+            "min": 1,
+            "max": 15
+        },
+        "http_req_duration": {
+            "avg": 162.609018455044,
+            "min": 110.791017,
+            "med": 133.059856,
+            "max": 817.735403,
+            "p(90)": 222.0203407,
+            "p(95)": 259.62793899999986,
+            "thresholds": {
+                "p(95)<2500": false
+            }
+        },
+        "http_req_tls_handshaking": {
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 0.998949653508772,
+            "min": 0,
+            "med": 0,
+            "max": 74.746487
+        },
+        "endpoint_login_duration": {
+            "avg": 211.0399090394736,
+            "min": 183.425484,
+            "med": 198.42157,
+            "max": 492.106864,
+            "p(90)": 245.63558049999995,
+            "p(95)": 287.7669670499994
+        },
+        "data_received": {
+            "count": 364392,
+            "rate": 6022.408968772778
+        },
+        "http_req_connecting": {
+            "p(95)": 0,
+            "avg": 0.888414399122807,
+            "min": 0,
+            "med": 0,
+            "max": 66.997818,
+            "p(90)": 0
+        }
+    }
+}
